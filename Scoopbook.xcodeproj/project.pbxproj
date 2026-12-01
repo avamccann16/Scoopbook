@@ -6,8 +6,17 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E5191AA830BE593E0035BD97 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AA730BE593E0035BD97 /* FirebaseAuth */; };
+		E5191AAA30BE593E0035BD97 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AA930BE593E0035BD97 /* FirebaseFirestore */; };
+		E5191AAC30BE593E0035BD97 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AAB30BE593E0035BD97 /* FirebaseStorage */; };
+		E5191AAF30BE59650035BD97 /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AAE30BE59650035BD97 /* GooglePlacesSwift */; };
+		E5191AB130BE5A1C0035BD97 /* AI Learning.md in Resources */ = {isa = PBXBuildFile; fileRef = E5191AB030BE5A1C0035BD97 /* AI Learning.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E5191A8E30BE55560035BD97 /* Scoopbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scoopbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5191AB030BE5A1C0035BD97 /* AI Learning.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "AI Learning.md"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -22,6 +31,10 @@
 		E5191A8B30BE55560035BD97 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				E5191AA830BE593E0035BD97 /* FirebaseAuth in Frameworks */,
+				E5191AAA30BE593E0035BD97 /* FirebaseFirestore in Frameworks */,
+				E5191AAC30BE593E0035BD97 /* FirebaseStorage in Frameworks */,
+				E5191AAF30BE59650035BD97 /* GooglePlacesSwift in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -30,6 +43,7 @@
 		E5191A8530BE55560035BD97 = {
 			isa = PBXGroup;
 			children = (
+				E5191AB030BE5A1C0035BD97 /* AI Learning.md */,
 				E5191A9030BE55560035BD97 /* Scoopbook */,
 				E5191A8F30BE55560035BD97 /* Products */,
 			);
@@ -60,6 +74,12 @@
 				E5191A9030BE55560035BD97 /* Scoopbook */,
 			);
 			name = Scoopbook;
+			packageProductDependencies = (
+				E5191AA730BE593E0035BD97 /* FirebaseAuth */,
+				E5191AA930BE593E0035BD97 /* FirebaseFirestore */,
+				E5191AAB30BE593E0035BD97 /* FirebaseStorage */,
+				E5191AAE30BE59650035BD97 /* GooglePlacesSwift */,
+			);
 			productName = Scoopbook;
 			productReference = E5191A8E30BE55560035BD97 /* Scoopbook.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +108,10 @@
 			);
 			mainGroup = E5191A8530BE55560035BD97;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E5191AA630BE593E0035BD97 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				E5191AAD30BE59650035BD97 /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E5191A8F30BE55560035BD97 /* Products */;
 			projectDirPath = "";
@@ -102,6 +126,7 @@
 		E5191A8C30BE55560035BD97 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				E5191AB130BE5A1C0035BD97 /* AI Learning.md in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
@@ -320,6 +345,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E5191AA630BE593E0035BD97 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+		E5191AAD30BE59650035BD97 /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.4.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E5191AA730BE593E0035BD97 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E5191AA630BE593E0035BD97 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		E5191AA930BE593E0035BD97 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E5191AA630BE593E0035BD97 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		E5191AAB30BE593E0035BD97 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E5191AA630BE593E0035BD97 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		E5191AAE30BE59650035BD97 /* GooglePlacesSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E5191AAD30BE59650035BD97 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlacesSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E5191A8630BE55560035BD97 /* Project object */;
 	validationLevel = 1;

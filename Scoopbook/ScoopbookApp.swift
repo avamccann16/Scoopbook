@@ -6,9 +6,16 @@
 //
 
 import SwiftUI
+import FirebaseCore
 
 @main
 struct ScoopbookApp: App {
+
+    // init runs once, when the app launches, before any screen is shown.
+    init() {
+        FirebaseApp.configure() // connects this app to YOUR Firebase project, using GoogleService-Info.plist
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
