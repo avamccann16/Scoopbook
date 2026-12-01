@@ -1,0 +1,8 @@
+# Secrets — never push these
+Secrets.swift
+GoogleService-Info.plist
+
+# Xcode and Mac clutter
+xcuserdata/
+.DS_Store
+DerivedData/
