@@ -33,4 +33,4 @@ Your reviews sync to the cloud, so they're still there when you log back in on a
 ## Contact
 
 **Ava McCann**
-- LinkedIn: [TODO: your LinkedIn URL](https://www.linkedin.com/in/TODO)
+- LinkedIn: [linkedin.com/in/ava-mccann](https://www.linkedin.com/in/ava-mccann)
