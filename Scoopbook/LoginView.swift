@@ -19,7 +19,7 @@ struct LoginView: View {
 
     var body: some View {
         VStack {
-            Image("logo") // add an image named "logo" to the Assets catalog
+            Image("ScoopbookBadge") // the logo image in the Assets catalog
                 .resizable()
                 .scaledToFit()
 

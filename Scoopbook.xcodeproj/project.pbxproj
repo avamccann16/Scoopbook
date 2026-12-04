@@ -11,12 +11,12 @@
 		E5191AAA30BE593E0035BD97 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AA930BE593E0035BD97 /* FirebaseFirestore */; };
 		E5191AAC30BE593E0035BD97 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AAB30BE593E0035BD97 /* FirebaseStorage */; };
 		E5191AAF30BE59650035BD97 /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E5191AAE30BE59650035BD97 /* GooglePlacesSwift */; };
-		E5191AB130BE5A1C0035BD97 /* AI Learning.md in Resources */ = {isa = PBXBuildFile; fileRef = E5191AB030BE5A1C0035BD97 /* AI Learning.md */; };
+		E5CC007A30C088EC00632732 /* AGENTS.md in Resources */ = {isa = PBXBuildFile; fileRef = E5CC007930C088EC00632732 /* AGENTS.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		E5191A8E30BE55560035BD97 /* Scoopbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scoopbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E5191AB030BE5A1C0035BD97 /* AI Learning.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "AI Learning.md"; sourceTree = "<group>"; };
+		E5CC007930C088EC00632732 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,7 +43,7 @@
 		E5191A8530BE55560035BD97 = {
 			isa = PBXGroup;
 			children = (
-				E5191AB030BE5A1C0035BD97 /* AI Learning.md */,
+				E5CC007930C088EC00632732 /* AGENTS.md */,
 				E5191A9030BE55560035BD97 /* Scoopbook */,
 				E5191A8F30BE55560035BD97 /* Products */,
 			);
@@ -126,7 +126,7 @@
 		E5191A8C30BE55560035BD97 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
-				E5191AB130BE5A1C0035BD97 /* AI Learning.md in Resources */,
+				E5CC007A30C088EC00632732 /* AGENTS.md in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */

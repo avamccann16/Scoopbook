@@ -19,7 +19,7 @@ struct ContentView: View {
             if !authChecked {
                 ProgressView() // a spinner, shown for a moment while Firebase checks
             } else if signedIn {
-                HomeView() // the signed-in screen (a placeholder until Step 4 adds the map)
+                ListView() // the signed-in screen (a placeholder until Step 4 adds the map)
             } else {
                 LoginView()
             }
