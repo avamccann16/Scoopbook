@@ -8,6 +8,7 @@
 import SwiftUI
 import PhotosUI
 import MapKit
+import AudioToolbox
 import FirebaseAuth
 import FirebaseFirestore
 import FirebaseStorage
@@ -163,6 +164,7 @@ struct DetailView: View {
                     document = reviews.document(id) // this review was saved before, so use its existing document
                 }
                 let data = try Firestore.Encoder().encode(review) // convert the Review struct into fields Firestore can store
+                AudioServicesPlaySystemSound(1016) // a built-in "sent" sound. Change the number to try another
                 try await document.setData(data) // send it to Firestore and wait for the server to confirm
             } catch {
                 print("😡 ERROR: Could not save \(review.flavor). \(error.localizedDescription)")

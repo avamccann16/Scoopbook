@@ -13,6 +13,10 @@ import FirebaseFirestore
 enum ServeType: String, Codable, CaseIterable, Identifiable {
     case hard = "Hard"
     case soft = "Soft Serve"
+    case gelato = "Gelato"
+    case froyo = "Frozen Yogurt"
+    case custard = "Custard"
+    case other = "Other"
 
     var id: String { rawValue }
 }
