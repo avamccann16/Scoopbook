@@ -18,10 +18,9 @@ Your reviews sync to the cloud, so they're still there when you log back in on a
 
 ## Screenshots
 
-<!-- TODO: put the screenshot files in the screenshots/ folder, then fix the file names below -->
-| Log In | Review List | Review Detail |
-|:---:|:---:|:---:|
-| <img src="screenshots/login.png" width="250"> | <img src="screenshots/list.png" width="250"> | <img src="screenshots/detail.png" width="250"> |
+| Log In | Review List | New Review | Review Detail |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/login.png" width="200" alt="Log in screen"> | <img src="screenshots/list.png" width="200" alt="List of reviews"> | <img src="screenshots/new-review.png" width="200" alt="Blank new review"> | <img src="screenshots/detail.png" width="200" alt="Completed review with map"> |
 
 ## 60-Second Demo Video
 
