@@ -24,9 +24,9 @@ Your reviews sync to the cloud, so they're still there when you log back in on a
 
 ## 60-Second Demo Video
 
-[![Watch the Scoopbook demo on YouTube](https://img.youtube.com/vi/7qZhC6oGlJs/maxresdefault.jpg)](https://www.youtube.com/watch?v=7qZhC6oGlJs)
+[![Watch the Scoopbook demo on YouTube](https://img.youtube.com/vi/rZaaQ1UvIdI/maxresdefault.jpg)](https://www.youtube.com/watch?v=rZaaQ1UvIdI)
 
-▶️ [Watch the demo on YouTube](https://www.youtube.com/watch?v=7qZhC6oGlJs)
+▶️ [Watch the demo on YouTube](https://www.youtube.com/watch?v=rZaaQ1UvIdI)
 
 ## Contact
 
