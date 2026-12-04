@@ -45,6 +45,12 @@ struct LoginView: View {
         .textFieldStyle(.roundedBorder)
         .font(.title2)
         .padding()
+        .background { // drawn behind everything else, and does not change the layout
+            Image("SprinklesBackdrop")
+                .resizable()
+                .scaledToFill()
+                .ignoresSafeArea() // stretch the backdrop over the whole screen, edge to edge
+        }
         .alert(alertMessage, isPresented: $alertIsPresented) { // a pop-up message, shown when alertIsPresented is true
             Button("OK") { }
         }
